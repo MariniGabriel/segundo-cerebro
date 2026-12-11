@@ -25,3 +25,7 @@ Volta de viagem em 16/12.
 - Quem pega a Cloud Page do Giga que vence 14/12, antes da volta dele?
 - O blog post atrasado do Giga espera a volta ou passa para outra pessoa?
 - Geraldo é o destino natural do que precisar ser redistribuído, pela semana livre no eKyte. Confirmar com ele a capacidade real em H/H.
+
+## Relacionado
+- [[ICE Score e priorização por capacidade]]
+- [[Amaral Gabriel]]

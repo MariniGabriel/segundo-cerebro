@@ -14,7 +14,7 @@ Vault do Gabriel, sincronizado via GitHub privado e plugin Obsidian Git. O Muse 
 ## Como usar
 - Capturou, joga na Inbox. Organizar é um passo separado, na revisão.
 - Uma nota, um assunto. Título claro, sem depender da pasta para fazer sentido.
-- Linkar notas relacionadas com [[links]] em vez de duplicar conteúdo.
+- Linkar notas relacionadas com `[[links]]` em vez de duplicar conteúdo.
 - Decisão importante vira nota própria, com contexto e motivo, linkada ao projeto.
 - Reunião vira nota em `03 Resources/Reuniões`, com data no título, e as decisões dela linkam para os projetos afetados.
 - Projeto que terminou vai inteiro para `04 Archive`, sem apagar histórico.
