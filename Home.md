@@ -1,17 +1,20 @@
 # Segundo Cérebro
 
-Vault do Gabriel, sincronizado via GitHub privado e plugin Obsidian Git.
+Vault do Gabriel, sincronizado via GitHub privado e plugin Obsidian Git. O Muse lê e escreve aqui também.
+
+## Mapa
+- [[00 Inbox]]: captura rápida, sem organizar. Tudo entra aqui primeiro.
+- [[01 Projects]]: projetos ativos com prazo e entrega, separados em V4 e Pessoal.
+- [[02 Areas]]: responsabilidades contínuas, sem data de fim.
+- [[03 Resources]]: referências, pessoas, reuniões e leituras.
+- [[04 Archive]]: o que terminou ou saiu de foco.
+- [[Daily]]: uma nota por dia, foco, reuniões, decisões e aprendizados.
+- [[99 System]]: regras, convenções e modelos do vault.
 
 ## Como usar
-- Tudo que chega e ainda não tem lugar vai para `00 Inbox`.
-- Projetos com prazo e entrega ficam em `01 Projects`.
-- Áreas contínuas da vida e do trabalho ficam em `02 Areas`.
-- Referências e material de consulta ficam em `03 Resources`.
-- O que terminou vai para `04 Archive`.
-- Notas do dia ficam em `Daily`, uma por dia.
-- Modelos e regras do vault ficam em `99 System`.
-
-## Regras
+- Capturou, joga na Inbox. Organizar é um passo separado, na revisão.
 - Uma nota, um assunto. Título claro, sem depender da pasta para fazer sentido.
 - Linkar notas relacionadas com [[links]] em vez de duplicar conteúdo.
-- Inbox esvaziada na revisão semanal: cada item vira projeto, área, recurso ou arquivo.
+- Decisão importante vira nota própria, com contexto e motivo, linkada ao projeto.
+- Reunião vira nota em `03 Resources/Reuniões`, com data no título, e as decisões dela linkam para os projetos afetados.
+- Projeto que terminou vai inteiro para `04 Archive`, sem apagar histórico.
