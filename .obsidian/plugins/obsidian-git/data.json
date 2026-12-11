@@ -1,0 +1,1 @@
+{"autoPullInterval":5,"autoPullOnBoot":true,"autoSaveInterval":5,"commitDateFormat":"YYYY-MM-DD HH:mm:ss","commitMessage":"vault backup: {{date}}","disablePush":false,"pullBeforePush":true,"showStatusBar":true}
