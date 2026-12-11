@@ -13,3 +13,6 @@ Casamento em 02/11/2029, planejado com calma e sem virar fonte de estresse.
 
 ## Próximo passo
 Receber o feedback da Beatriz na página e ajustar o que ela pedir.
+
+## Pessoas
+- [[Beatriz Lobato]]
