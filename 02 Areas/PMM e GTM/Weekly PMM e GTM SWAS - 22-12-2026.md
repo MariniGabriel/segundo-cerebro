@@ -47,3 +47,7 @@ Fonte: chats do Claude no projeto [PMM] Tarefas, lidos em 22/12/2026, e prepara�
   - Leonardo: documentar hipóteses de validação em planilha para apresentar ao Figueiredo.
   - Grupo: acompanhar chamadas e treinamentos do Figueiredo como referência de sales enablement.
 - Sala de Dono: Leonardo orientou focar primeiro no Figueiredo e retomar Sala de Dono forte depois.
+- Correção registrada pelo Claude ao ler a transcrição: janeiro é período de teste/peças no ar, não rollout completo confirmado. O acidente do Basílio e estúdio interditado soam como brincadeira na conversa, não fato confirmado. A planilha de hipóteses foi proposta do Leonardo, não atribuição fechada.
+- Em 22/12 19:35 o Muse do Marini subiu a transcrição no chat [GTM] SWAS (Nova E.E.). O Claude confirmou contexto salvo e backlog do GTM montado: 5 tarefas com dono e 9 sem dono, nada criado no Ekyte. Arquivos claude/gtm-swas-backlog.md e claude/weekly-pmm-2026-12-22-contexto.md.
+- Sem dono no backlog do GTM: roteiros Meta, copy da LP, cases, design/publicação da LP, gravação/edição, formulário nativo, campanha Meta sem verba, acompanhamento das calls do Figueiredo e disparo CRM opcional.
+- Alerta do Claude: mensagem um preço cobre tudo não bate com páginas do NBO, que cobram mídia e SDR-IA à parte. Confirmar com Figueiredo antes do briefing.
