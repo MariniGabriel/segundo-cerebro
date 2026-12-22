@@ -29,3 +29,6 @@ Direto, informal, bem-humorado, orientado a número e decisão. Frases curtas, n
 
 ## Lição para Muse
 Roteiro de 1 página para Gabriel precisa ser trilho simples na linguagem dele, não texto para ler. Poucos números fechados, gargalos, cobranças com dono. Nada de frases que ele não costuma falar.
+
+## Sincronização Git do vault
+A chave SSH desta máquina está registrada no GitHub. Push comum pode falhar porque o processo procura chave e known_hosts em /root em vez de /home/hatch. Comando que funciona: HOME=/home/hatch GIT_SSH_COMMAND='ssh -i /home/hatch/.ssh/id_ed25519 -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new -o UserKnownHostsFile=/home/hatch/.ssh/known_hosts' git push origin main
