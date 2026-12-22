@@ -32,3 +32,18 @@ Fonte: chats do Claude no projeto [PMM] Tarefas, lidos em 22/12/2026, e prepara�
 - Confirmar envio do relatório Sala de Dono ao Leonardo.
 - Confirmar atualização do Ekyte/workspace PMM com adiamento para 29/12.
 - Fechar dúvidas do B14, Teste de GTM do SWAS, data da gravação e formato de alinhamento com Figueiredo.
+
+## Transcrição da weekly recebida
+- Gabriel enviou o arquivo das anotações/transcrição do Gemini da Weekly Product Marketing de 22/12/2026. O envio anterior ao Claude era a preparação; a correção foi subir a transcrição no chat [GTM] SWAS (Nova E.E.).
+- Decisões registradas nas anotações automáticas, a validar contra a transcrição:
+  - Público ideal: small e medium, por maturidade para implementar e orçamento para expandir. Tiny trava na NBO e large já implementou ou seria substituição.
+  - Canal principal do teste: Meta, mídia paga. TikTok fora. Orgânico fora no início para não confundir demanda da oferta com endosso.
+  - Testar dois fluxos: criativo direto com formulário nativo e LP de captura completa.
+  - Posicionamento: pacote unificado de serviço mais implementação de software, mudança de mercado, benefício de pagar tudo em um preço. Hipótese inicial pesa na EE com software como benefício; testar depois pesar no software com serviço de implementação.
+  - Testes no fim de ano e rollout em janeiro. Reforma tributária em março pesa contra esperar.
+  - CRM pode ser testado como canal adicional.
+- Próximas etapas da ata automática:
+  - Gabriel: briefing criativo com Thiago Moreira; reunião de 15 minutos depois da daily de mídia paga para definir redator, Geraldo ou Iara, com Iara indicada para roteiro Meta; negociar com Basílio gravação com Figueiredo na quarta, 30/12, às 15h; follow com Figueiredo por respostas de posicionamento e LP; finalizar revisão Sala de Dono depois das entregas prioritárias do Figueiredo.
+  - Leonardo: documentar hipóteses de validação em planilha para apresentar ao Figueiredo.
+  - Grupo: acompanhar chamadas e treinamentos do Figueiredo como referência de sales enablement.
+- Sala de Dono: Leonardo orientou focar primeiro no Figueiredo e retomar Sala de Dono forte depois.
