@@ -51,3 +51,11 @@ Fonte: chats do Claude no projeto [PMM] Tarefas, lidos em 22/12/2026, e prepara�
 - Em 22/12 19:35 o Muse do Marini subiu a transcrição no chat [GTM] SWAS (Nova E.E.). O Claude confirmou contexto salvo e backlog do GTM montado: 5 tarefas com dono e 9 sem dono, nada criado no Ekyte. Arquivos claude/gtm-swas-backlog.md e claude/weekly-pmm-2026-12-22-contexto.md.
 - Sem dono no backlog do GTM: roteiros Meta, copy da LP, cases, design/publicação da LP, gravação/edição, formulário nativo, campanha Meta sem verba, acompanhamento das calls do Figueiredo e disparo CRM opcional.
 - Alerta do Claude: mensagem um preço cobre tudo não bate com páginas do NBO, que cobram mídia e SDR-IA à parte. Confirmar com Figueiredo antes do briefing.
+
+## Briefing criativo e apresentação 23/12
+- Documento no Claude: GTM SWAS: do posicionamento ao briefing criativo, abas Posicionamento e mensagem e Creative brief.
+- Apresentação montada: GTM SWAS: posicionamento, mensagem e creative brief, 16 slides, https://claude.ai/artifact/FVtornsERxPc9htHVGP6FW
+- Alinhamento: 24/12/2026 21:00 às 21:30 com Leonardo e Thiago.
+- Oferta do mapa: implantação do sistema completo em 30 dias, interseção V1/V2/V3. Mensagem central: Do plano ao sistema funcionando. Estrutura: Atrair; Atender e vender; Enxergar e decidir. SDR-IA é item, não oferta.
+- Preço cobre serviço e software V4; mídia e conversas WhatsApp à parte. Não usar tudo incluso, valor, garantia ou promessa nas peças.
+- Fechar na reunião: redator, dono dos roteiros, cases/provas, verba, nome comercial e donos de LP/formulário/campanha.
