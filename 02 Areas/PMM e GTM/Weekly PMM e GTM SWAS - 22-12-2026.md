@@ -64,3 +64,8 @@ Fonte: chats do Claude no projeto [PMM] Tarefas, lidos em 22/12/2026, e prepara�
 - Leonardo aprovou a tese, mas pediu messaging menos teórica: deixar claro o produto, que não é curso, como funciona, entrega, emoção, dor e prova social.
 - Ideia de ad Finclass com empilhamento/legos; Leonardo ficou de enviar referência.
 - Agenda de 24/12 cancelada. Novo alinhamento segunda 28/12 8:00 às 8:30 com Thiago e Leonardo.
+
+## Rotina de leitura do Claude
+- Todo dia útil, início e fim do dia, Muse lê no Claude o projeto [PMM] Tarefas e o chat [GTM] SWAS, com roadmap e backlogs.
+- Backlog PMM da área e backlog do GTM SWAS são separados.
+- Mudanças confirmadas atualizam snapshot, memória e esta nota do Obsidian para a Daily PMM.
