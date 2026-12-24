@@ -59,3 +59,8 @@ Fonte: chats do Claude no projeto [PMM] Tarefas, lidos em 22/12/2026, e prepara�
 - Oferta do mapa: implantação do sistema completo em 30 dias, interseção V1/V2/V3. Mensagem central: Do plano ao sistema funcionando. Estrutura: Atrair; Atender e vender; Enxergar e decidir. SDR-IA é item, não oferta.
 - Preço cobre serviço e software V4; mídia e conversas WhatsApp à parte. Não usar tudo incluso, valor, garantia ou promessa nas peças.
 - Fechar na reunião: redator, dono dos roteiros, cases/provas, verba, nome comercial e donos de LP/formulário/campanha.
+
+## Feedback Leonardo 24/12 e agenda segunda
+- Leonardo aprovou a tese, mas pediu messaging menos teórica: deixar claro o produto, que não é curso, como funciona, entrega, emoção, dor e prova social.
+- Ideia de ad Finclass com empilhamento/legos; Leonardo ficou de enviar referência.
+- Agenda de 24/12 cancelada. Novo alinhamento segunda 28/12 8:00 às 8:30 com Thiago e Leonardo.
