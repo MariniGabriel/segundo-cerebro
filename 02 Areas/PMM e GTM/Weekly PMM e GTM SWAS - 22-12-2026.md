@@ -74,3 +74,8 @@ Fonte: chats do Claude no projeto [PMM] Tarefas, lidos em 22/12/2026, e prepara�
 - Leitura não realizada: às 10:43-10:45 o Claude.ai redirecionou para a tela de login, sem conta visível e sem sessão ativa como conteudo@v4company.com. Nenhum chat ou artefato foi lido, nada foi enviado ou editado.
 - Sem mudança confirmada no backlog PMM da área nem no backlog do GTM SWAS desde o estado de 24/12/2026; também não está confirmado que nada mudou, porque a fonte não foi acessada.
 - Para a Daily PMM de hoje vale o estado conhecido: alinhamento [GTM] SWAS às 08:00-08:30 com Thiago Moreira e Leonardo Ribeiro já ocorreu nesta manhã; B14, Teste de GTM do SWAS, segue como foco, com B2/B6/B8/B9 com prazo 29/12/2026.
+
+## Retomada 28/12/2026 14:26
+- Leitura novamente não realizada: o Claude.ai redirecionou para a tela de login, sem conta visível e sem sessão ativa como conteudo@v4company.com. Nenhum chat ou artefato foi lido, nada foi enviado ou editado e a aba de login foi fechada.
+- Sem mudança confirmada no backlog PMM da área nem no backlog do GTM SWAS desde 24/12/2026; a fonte segue inacessível nesta rota.
+- Para hoje segue valendo o estado conhecido: B14, Teste de GTM do SWAS, como foco e B2/B6/B8/B9 com prazo 29/12/2026. Retomada depende de sessão ativa conteudo@v4company.com.
