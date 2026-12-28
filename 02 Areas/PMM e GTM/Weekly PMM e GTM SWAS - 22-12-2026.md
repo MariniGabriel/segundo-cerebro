@@ -83,3 +83,8 @@ Fonte: chats do Claude no projeto [PMM] Tarefas, lidos em 22/12/2026, e prepara�
 ## Atualização GTM SWAS 28/12
 - Backlog PMM da área sem mudança desde 24/12.
 - GTM SWAS virou backlog de 25 tarefas no Ekyte, com roadmap atualizado. Nome comercial com Gabriel, apoio de Léo e Thiago, 28 a 30/12. Roteiros sem dono e gravação em 30/12. Teste de janeiro só no motor 2, CPMQL. Estáticos só na LP. Copy da página com dono divergente entre call, Yara, e roadmap, Gabriel. Novo card da página 11383046, 31/12 a 02/01.
+
+## Leitura de fim do dia 28/12/2026
+- Leitura de fim do dia não realizada nesta rota agendada: às 18:36-18:38 o Claude.ai redirecionou para a tela de login, sem conta visível e sem sessão ativa como conteudo@v4company.com. Nenhum chat ou artefato foi relido, nada foi enviado ou editado.
+- Sem mudança confirmada depois da leitura das 15:50; também não está confirmado que nada mudou nesse intervalo, porque a fonte não foi acessada nesta rota.
+- Para amanhã fica o estado das 15:50: backlog PMM da área sem mudança desde 24/12, última mensagem do Backlog do Ekyte em 22/12 18:09; GTM SWAS com 25 tarefas B1-B25 no Ekyte, nome comercial com Gabriel (apoio Léo e Thiago) de 28 a 30/12, roteiros sem dono, gravação em 30/12, card da página 11383046 de 31/12 a 02/01, infográfico de 18 a 26/01 e enablement de 27 a 29/01. Retomada da leitura depende de sessão ativa conteudo@v4company.com.
