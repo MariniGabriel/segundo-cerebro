@@ -69,3 +69,8 @@ Fonte: chats do Claude no projeto [PMM] Tarefas, lidos em 22/12/2026, e prepara�
 - Todo dia útil, início e fim do dia, Muse lê no Claude o projeto [PMM] Tarefas e o chat [GTM] SWAS, com roadmap e backlogs.
 - Backlog PMM da área e backlog do GTM SWAS são separados.
 - Mudanças confirmadas atualizam snapshot, memória e esta nota do Obsidian para a Daily PMM.
+
+## Leitura de início do dia 28/12/2026
+- Leitura não realizada: às 10:43-10:45 o Claude.ai redirecionou para a tela de login, sem conta visível e sem sessão ativa como conteudo@v4company.com. Nenhum chat ou artefato foi lido, nada foi enviado ou editado.
+- Sem mudança confirmada no backlog PMM da área nem no backlog do GTM SWAS desde o estado de 24/12/2026; também não está confirmado que nada mudou, porque a fonte não foi acessada.
+- Para a Daily PMM de hoje vale o estado conhecido: alinhamento [GTM] SWAS às 08:00-08:30 com Thiago Moreira e Leonardo Ribeiro já ocorreu nesta manhã; B14, Teste de GTM do SWAS, segue como foco, com B2/B6/B8/B9 com prazo 29/12/2026.
