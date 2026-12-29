@@ -94,6 +94,11 @@ Fonte: chats do Claude no projeto [PMM] Tarefas, lidos em 22/12/2026, e prepara�
 - Sem mudança confirmada no backlog PMM da área nem no backlog do GTM SWAS desde a leitura de 28/12 15:50 e as correções de 29/12 via Claude; também não está confirmado que nada mudou, porque a fonte não foi acessada nesta rota.
 - Para a Daily PMM de hoje vale o estado conhecido mais recente, incluindo B2 adiado para 30/12, copy da página corrigida para Yara no roadmap e naming sem candidatos aguardando decisões de Gabriel. Retomada depende de sessão ativa conteudo@v4company.com acessível à leitura.
 
+## Leitura de fim do dia 29/12/2026
+- Leitura não realizada nesta rota agendada: às 18:36-18:37 o Claude.ai redirecionou para https://claude.ai/login, sem conta visível e sem sessão ativa como conteudo@v4company.com. Nenhum chat ou artefato foi lido, nada foi enviado ou editado e a aba de login foi fechada.
+- Sem mudança confirmada no backlog PMM da área nem no backlog do GTM SWAS desde a leitura de 28/12 15:50 e as correções de 29/12 via Claude; também não está confirmado que nada mudou, porque a fonte não foi acessada nesta rota.
+- Para amanhã fica o estado conhecido mais recente, incluindo B2 adiado para 30/12, copy da página corrigida para Yara no roadmap e naming sem candidatos aguardando decisões de Gabriel. Retomada depende de sessão ativa conteudo@v4company.com acessível à leitura.
+
 ## Follow e correções 29/12
 - Claude montou agenda e mensagens de follow do GTM SWAS por canal/executor, formato 🧵.
 - Naming sem candidatos ainda; arquitetura recomendada nome próprio em português assinado pela V4.
