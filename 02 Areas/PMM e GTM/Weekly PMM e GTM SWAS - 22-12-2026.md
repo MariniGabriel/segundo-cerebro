@@ -88,3 +88,9 @@ Fonte: chats do Claude no projeto [PMM] Tarefas, lidos em 22/12/2026, e prepara�
 - Leitura de fim do dia não realizada nesta rota agendada: às 18:36-18:38 o Claude.ai redirecionou para a tela de login, sem conta visível e sem sessão ativa como conteudo@v4company.com. Nenhum chat ou artefato foi relido, nada foi enviado ou editado.
 - Sem mudança confirmada depois da leitura das 15:50; também não está confirmado que nada mudou nesse intervalo, porque a fonte não foi acessada nesta rota.
 - Para amanhã fica o estado das 15:50: backlog PMM da área sem mudança desde 24/12, última mensagem do Backlog do Ekyte em 22/12 18:09; GTM SWAS com 25 tarefas B1-B25 no Ekyte, nome comercial com Gabriel (apoio Léo e Thiago) de 28 a 30/12, roteiros sem dono, gravação em 30/12, card da página 11383046 de 31/12 a 02/01, infográfico de 18 a 26/01 e enablement de 27 a 29/01. Retomada da leitura depende de sessão ativa conteudo@v4company.com.
+
+## Follow e correções 29/12
+- Claude montou agenda e mensagens de follow do GTM SWAS por canal/executor, formato 🧵.
+- Naming sem candidatos ainda; arquitetura recomendada nome próprio em português assinado pela V4.
+- Itens de estratégia/segmentação/estrutura citados na daily não existem como tarefas no Ekyte ou roadmap, correção registrada.
+- Copy da página no roadmap corrigida para Yara. B2 Sala de Dono vai para 30/12.
