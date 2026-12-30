@@ -104,6 +104,11 @@ Fonte: chats do Claude no projeto [PMM] Tarefas, lidos em 22/12/2026, e prepara�
 - Sem mudança confirmada no backlog PMM da área nem no backlog do GTM SWAS desde a leitura de 28/12 15:50 e as correções/fechamento de 29/12 via Claude; também não está confirmado que nada mudou, porque a fonte não foi acessada nesta rota.
 - Para a Daily PMM de hoje vale o estado conhecido mais recente: Weekly Product Marketing 30/12 10:00-10:45, B2, Debrief retroativo da Sala de Dono, com prazo hoje, e no GTM SWAS vencem hoje 11383030, Definir nome comercial (Gabriel Marini), e 11383046, Página de captura com cases (briefing) (Gabriel Longo Amaral); vídeos SW001-SW009 seguiam em revisão de copy com Thiago Moreira no fechamento de 29/12. Retomada depende de sessão ativa conteudo@v4company.com acessível à leitura.
 
+## Leitura de fim do dia 30/12/2026
+- Leitura não realizada nesta rota agendada: às 18:36-18:37 o Claude.ai redirecionou para https://claude.ai/login, sem conta visível e sem sessão ativa como conteudo@v4company.com. Nenhum chat ou artefato foi lido, nada foi enviado ou editado e a aba de login foi fechada.
+- Sem mudança confirmada nesta leitura no backlog PMM da área nem no backlog do GTM SWAS desde a leitura de 28/12 15:50 e as correções/fechamento de 29/12 via Claude; também não está confirmado que nada mudou, porque a fonte não foi acessada nesta rota.
+- Para amanhã vale o estado conhecido mais recente registrado nas outras frentes de 30/12: direção do nome comercial V4 Pace com V4 Engine como sugestão (explicação ao Figueiredo pendente, checagem INPI/jurídico pendente), retomada da tarefa de métricas para métricas próprias do GTM focadas em mídia, página de captura rodando com Amaral, e SW001-SW009 aguardando liberação das copys por Thiago para revisão de Gabriel. Retomada da leitura depende de sessão ativa conteudo@v4company.com acessível à leitura.
+
 ## Follow e correções 29/12
 - Claude montou agenda e mensagens de follow do GTM SWAS por canal/executor, formato 🧵.
 - Naming sem candidatos ainda; arquitetura recomendada nome próprio em português assinado pela V4.
