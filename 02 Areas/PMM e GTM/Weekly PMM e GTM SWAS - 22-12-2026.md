@@ -119,3 +119,8 @@ Fonte: chats do Claude no projeto [PMM] Tarefas, lidos em 22/12/2026, e prepara�
 - Naming sem candidatos ainda; arquitetura recomendada nome próprio em português assinado pela V4.
 - Itens de estratégia/segmentação/estrutura citados na daily não existem como tarefas no Ekyte ou roadmap, correção registrada.
 - Copy da página no roadmap corrigida para Yara. B2 Sala de Dono vai para 30/12.
+
+## Leitura de fim do dia 31/12/2026
+- Leitura não realizada nesta rota agendada: às 18:36-18:37 o Claude.ai redirecionou para https://claude.ai/login, sem conta visível e sem sessão ativa como conteudo@v4company.com. Nenhum chat ou artefato foi lido, nada foi enviado ou editado e a aba de login foi fechada.
+- Sem mudança confirmada nesta leitura no backlog PMM da área nem no backlog do GTM SWAS desde a leitura de 28/12 15:50 e as correções/fechamento de 29/12 via Claude; também não está confirmado que nada mudou, porque a fonte não foi acessada nesta rota.
+- Para amanhã vale o estado conhecido mais recente registrado nas outras frentes de 30/12: direção do nome comercial V4 Pace com V4 Engine como sugestão (explicação ao Figueiredo pendente, checagem INPI/jurídico pendente), retomada da tarefa de métricas para métricas próprias do GTM focadas em mídia, página de captura rodando com Amaral, e SW001-SW009 com Lucas Basílio em 30/12. Retomada da leitura depende de sessão ativa conteudo@v4company.com acessível à leitura.
